@@ -2,8 +2,8 @@
 
 
 void printDynamicArray(int* arr, int& logicSize, int& factSize, char mode) {
-	if (mode=='b') std::cout << "ƒËÌ‡ÏË˜ÂÒÍËÈ Ï‡ÒÒË‚: ";//base
-	else if (mode=='l') std::cout << "—Ô‡ÒË·Ó! ¬‡¯ Ï‡ÒÒË‚: ";//last
+	if (mode=='b') std::cout << "–î–∏–Ω–∞–º–∏—á–µ—Å–∫–∏–π –º–∞—Å—Å–∏–≤: ";//base
+	else if (mode=='l') std::cout << "–°–ø–∞—Å–∏–±–æ! –í–∞—à –º–∞—Å—Å–∏–≤: ";//last
 	for (int i = 0; i < factSize; ++i) {
 		if (i<logicSize) {
 			std::cout << arr[i] << " ";
@@ -51,13 +51,13 @@ int main() {
 	int factSize{ 0 }, logicSize{ 0 };
 	
 	while (true) {
-		std::cout << "¬‚Â‰ËÚÂ Ù‡ÍÚË˜ÂcÍËÈ ‡ÁÏÂ Ï‡ÒÒË‚‡: ";
+		std::cout << "–í–≤–µ–¥–∏—Ç–µ —Ñ–∞–∫—Ç–∏—á–µc–∫–∏–π —Ä–∞–∑–º–µ—Ä –º–∞—Å—Å–∏–≤–∞: ";
 		std::cin >> factSize;
-		std::cout << "¬‚Â‰ËÚÂ ÎÓ„Ë˜ÂÒÍËÈ ‡ÁÏÂ Ï‡ÒÒË‚‡: ";
+		std::cout << "–í–≤–µ–¥–∏—Ç–µ –ª–æ–≥–∏—á–µ—Å–∫–∏–π —Ä–∞–∑–º–µ—Ä –º–∞—Å—Å–∏–≤–∞: ";
 		std::cin >> logicSize;
 
 		if (logicSize > factSize) {
-			std::cerr << "Œ¯Ë·Í‡! ÀÓ„Ë˜ÂÒÍËÈ ‡ÁÏÂ Ï‡ÒÒË‚‡ ÌÂ ÏÓÊÂÚ ÔÂ‚˚¯‡Ú¸ Ù‡ÍÚË˜ÂÒÍËÈ!\n\n";
+			std::cerr << "–û—à–∏–±–∫–∞! –õ–æ–≥–∏—á–µ—Å–∫–∏–π —Ä–∞–∑–º–µ—Ä –º–∞—Å—Å–∏–≤–∞ –Ω–µ –º–æ–∂–µ—Ç –ø—Ä–µ–≤—ã—à–∞—Ç—å —Ñ–∞–∫—Ç–∏—á–µ—Å–∫–∏–π!\n\n";
 			continue;
 		}
 		break;
@@ -67,7 +67,7 @@ int main() {
 
 	int count{ 0 };
 	while (count != logicSize) {
-		std::cout << "¬‚Â‰ËÚÂ arr[" << count << "]:";
+		std::cout << "–í–≤–µ–¥–∏—Ç–µ arr[" << count << "]:";
 		std::cin >> array[count];
 		++count;
 	}
@@ -75,13 +75,13 @@ int main() {
 
 	int input{ -1 };
 	while (input!=0) {
-		std::cout << "¬‚Â‰ËÚÂ ˝ÎÂÏÂÌÚ ‰Îˇ ‰Ó·‡‚ÎÂÌËˇ: ";
+		std::cout << "–í–≤–µ–¥–∏—Ç–µ —ç–ª–µ–º–µ–Ω—Ç –¥–ª—è –¥–æ–±–∞–≤–ª–µ–Ω–∏—è: ";
 		std::cin >> input;
 		if (input == 0) {
 			printDynamicArray(array, logicSize, factSize, 'l');
 			break;
 		}
-		array = appendToDynamicArray(input, logicSize, factSize,array); //Ó¯Ë·Í‡
+		array = appendToDynamicArray(input, logicSize, factSize,array); //–æ—à–∏–±–∫–∞
 		printDynamicArray(array, logicSize, factSize, 'b');
 	}
 	
